@@ -1,8 +1,6 @@
 # BakeryOS Run Dialog
 
-A small GTK4/libadwaita Run dialog for BakeryOS, written in Python, in
-the style of the Windows Win+R window: type the name of a program or a
-command with arguments, press OK or Enter, and it launches. Esc cancels.
+A small GTK4/libadwaita Run dialog for BakeryOS, written in Python
 
 ## Super+R shortcut
 
