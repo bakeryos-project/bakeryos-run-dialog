@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=BakeryOS Run Dialog
+GenericName=Run Command
+Comment=Launch an app or command by name
+Exec=bakeryos-run-dialog
+Icon=org.bakeryos.rundialog
+Terminal=false
+Type=Application
+Categories=Utility;System;
+Keywords=GTK;run;launch;command;execute;open;
+NoDisplay=true
+StartupNotify=true

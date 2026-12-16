@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.bakeryos.rundialog</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>BakeryOS Run Dialog</name>
+  <summary>Launch an app or command by name</summary>
+  <description>
+    <p>A small GTK4/libadwaita Run dialog in the style of the Windows
+    Win+R window. Type an app name, a command with arguments, or a
+    program path, then press OK or Enter. Recent commands are kept in
+    history and offered for completion.</p>
+    <p>On BakeryOS the bakeryos-gnome-extension binds Super+R to this
+    dialog.</p>
+  </description>
+  <developer id="org.bakeryos">
+    <name>smtdfc</name>
+  </developer>
+  <launchable type="desktop-id">org.bakeryos.rundialog.desktop</launchable>
+  <provides>
+    <binary>bakeryos-run-dialog</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+    <category>System</category>
+  </categories>
+  <releases>
+    <release version="0.1.0" date="2026-12-16">
+      <description>
+        <p>Initial release: GTK4 Run dialog with app name and command
+        resolution, completion, history, and file browsing.</p>
+      </description>
+    </release>
+  </releases>
+  <url type="homepage">https://github.com/bakeryos-project/bakeryos-run-dialog</url>
+  <url type="bugtracker">https://github.com/bakeryos-project/bakeryos-run-dialog/issues</url>
+</component>
